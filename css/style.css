@@ -1,0 +1,86 @@
+*{
+   /* border: 0; */
+   margin: 0;
+   padding: 0; 
+
+}
+
+
+header{
+    margin: 0;
+    background-color:slateblue;
+    color: white;
+   
+    text-align: center;
+   
+}
+
+section{
+    font-size:16px ;
+    font-family: arial;
+    /* color: brown; */
+    box-shadow: 1px 1px 5px steelblue;
+    width: 80%;
+    margin: 0 auto;
+    /* text-align: center; */
+    padding: 3%;
+}
+
+i{
+    font-size: 30px;
+    color: red;
+}
+
+footer{
+    background-color:slateblue;
+    color: white;
+    padding: 3%;
+    text-align: center;
+    
+}
+
+h3{
+
+    font-family: arial;
+    font-size: 35px;
+    text-shadow: 1px 1px 5px black;
+}
+
+h4{
+ font-family: arial;
+    font-size: 30px;
+    text-shadow: 1px 1px 5px black;
+
+}
+
+
+
+p{
+    font-size: 16px;
+    font-family: arial;
+    text-align: justify;
+}
+
+.paragrafo{
+
+text-align: center;
+}th{
+    border-radius: 25xp;
+    border: solid 2px rebeccapurple;
+    background-color: aqua;
+
+}
+table{
+    text-align: center;
+    border: solid 2px blue;
+}
+/* .caixa_principal{
+
+     display: flex; 
+     align-items: center;     
+     justify-content: space-between; 
+    
+     
+} */
+
+ 
